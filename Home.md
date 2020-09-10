@@ -1,3 +1,5 @@
+If you see `unordered` somewhere, any items after that are not in the right place and need to be replaced. Please see [How to change](https://github.com/itecompro/markdown-emoji-cheatsheet#how-to-change).
+
 - [Activities](#Activities)
 - [Flags](#Flags)
 - [Food](#Food)
