@@ -313,7 +313,22 @@
 | :paintbrush: `:paintbrush:` | :crayon: `:crayon:` | :memo: `:memo:` |
 | :pencil2: `:pencil2:` | :mag: `:mag:` | :mag_right: `:mag_right:` |
 | :lock_with_ink_pen: `:lock_with_ink_pen:` | :closed_lock_with_key: `:closed_lock_with_key:` | :lock: `:lock:` |
-| :unlock: `:unlock:` 
+| :unlock: `:unlock:` | :unordered: `:unordered:` | :bricks: `:bricks:` |
+| :broom: `:broom:` | :chair: `:chair:` | :chess_pawn: `:chess_pawn:` |
+| :coat: `:coat:` | :compass: `:compass:` | :curling_stone: `:curling_stone:` |
+| :diya_lamp: `:diya_lamp:` | :drop_of_blood: `:drop_of_blood:` | :firecracker: `:firecracker:` |
+| :flying_disc: `:flying_disc:` | :flying_saucer: `:flying_saucer:` | :foot: `:foot:` |
+| :goggles: `:goggles:` | :knife: `:knife:` | :lantern: `:lantern:` |
+| :lotion_bottle: `:lotion_bottle:` | :magnet: `:magnet:` | :luggage: `:luggage:` |
+| :gloves: `:gloves:` | :open_book: `:open_book:` | :pencil: `:pencil:` |
+| :razor: `:razor:` | :receipt: `:receipt:` | :red_envelope: `:red_envelope:` |
+| :roll_of_paper: `:roll_of_paper:` | :safety_pin: `:safety_pin:` | :telephone: `:telephone:` |
+| :test_tube: `:test_tube:` | :thread: `:thread:` | :toolbox: `:toolbox:` |
+| :ice_cube: `:ice_cube:` | :sponge: `:sponge:` | :kite: `:kite:` |
+| :parachute: `:parachute:` | :manual_wheelchair: `:manual_wheelchair:` | :motorized_wheelchair: `:motorized_wheelchair:` |
+| :mechanical_arm: `:mechanical_arm:` | :mechanical_leg: `:mechanical_leg:` | :petri_dish: `:petri_dish:` |
+| :nazar_amulet: `:nazar_amulet:` | :probing_cane: `:probing_cane:` | :safety_vest: `:safety_vest:` |
+| :soap: `:soap:` | :stethoscope: `:stethoscope:` 
 
 # People
 
@@ -415,7 +430,70 @@
 | :crown: `:crown:` | :rescue_worker_helmet: `:rescue_worker_helmet:` | :school_satchel: `:school_satchel:` |
 | :pouch: `:pouch:` | :purse: `:purse:` | :handbag: `:handbag:` |
 | :briefcase: `:briefcase:` | :eyeglasses: `:eyeglasses:` | :dark_sunglasses: `:dark_sunglasses:` |
-| :closed_umbrella: `:closed_umbrella:` | :open_umbrella: `:open_umbrella:` 
+| :closed_umbrella: `:closed_umbrella:` | :open_umbrella: `:open_umbrella:` | :unordered: `:unordered:` |
+| :ballet_shoes: `:ballet_shoes:` | :walking: `:walking:` | :running: `:running:` |
+| :dancers: `:dancers:` | :tshirt: `:tshirt:` | :swim_brief: `:swim_brief:` |
+| :star_struck: `:star_struck:` | :scarf: `:scarf:` | :socks: `:socks:` |
+| :satisfied: `:satisfied:` | :sari: `:sari:` | :punch: `:punch:` |
+| :shipit: `:shipit:` | :pout: `:pout:` | :poop: `:poop:` |
+| :shit: `:shit:` | :shoe: `:shoe:` | :pinching_hand: `:pinching_hand:` |
+| :no_good: `:no_good:` | :neckbeard: `:neckbeard:` | :microbe: `:microbe:` |
+| :massage: `:massage:` | :shorts: `:shorts:` | :hiking_boot: `:hiking_boot:` |
+| :adult: `:adult:` | :artist: `:artist:` | :astronaut: `:astronaut:` |
+| :bald_man: `:bald_man:` | :bald_woman: `:bald_woman:` | :bearded_person: `:bearded_person:` |
+| :billed_cap: `:billed_cap:` | :blond_haired_man: `:blond_haired_man:` | :blond_haired_person: `:blond_haired_person:` |
+| :blond_haired_woman: `:blond_haired_woman:` | :bone: `:bone:` | :bow: `:bow:` |
+| :bowl_with_spoon: `:bowl_with_spoon:` | :bowtie: `:bowtie:` | :brain: `:brain:` |
+| :breast_feeding: `:breast_feeding:` | :child: `:child:` | :cold_face: `:cold_face:` |
+| :construction_worker: `:construction_worker:` | :cook: `:cook:` | :cop: `:cop:` |
+| :couple_with_heart: `:couple_with_heart:` | :couplekiss: `:couplekiss:` | :curly_haired_man: `:curly_haired_man:` |
+| :curly_haired_woman: `:curly_haired_woman:` | :cursing_face: `:cursing_face:` | :deaf_man: `:deaf_man:` |
+| :deaf_person: `:deaf_person:` | :deaf_woman: `:deaf_woman:` | :detective: `:detective:` |
+| :ear_with_hearing_aid: `:ear_with_hearing_aid:` | :elf: `:elf:` | :elf_man: `:elf_man:` |
+| :elf_woman: `:elf_woman:` | :exploding_head: `:exploding_head:` | :facepalm: `:facepalm:` |
+| :facepunch: `:facepunch:` | :factory_worker: `:factory_worker:` | :fairy: `:fairy:` |
+| :fairy_man: `:fairy_man:` | :fairy_woman: `:fairy_woman:` | :family: `:family:` |
+| :farmer: `:farmer:` | :fire_extinguisher: `:fire_extinguisher:` | :firefighter: `:firefighter:` |
+| :frowning_person: `:frowning_person:` | :genie: `:genie:` | :genie_man: `:genie_man:` |
+| :genie_woman: `:genie_woman:` | :hand_over_mouth: `:hand_over_mouth:` | :handball_person: `:handball_person:` |
+| :health_worker: `:health_worker:` | :hot_face: `:hot_face:` | :information_desk_person: `:information_desk_person:` |
+| :judge: `:judge:` | :juggling_person: `:juggling_person:` | :kneeling_man: `:kneeling_man:` |
+| :kneeling_person: `:kneeling_person:` | :kneeling_woman: `:kneeling_woman:` | :lab_coat: `:lab_coat:` |
+| :lotus_position: `:lotus_position:` | :lotus_position_man: `:lotus_position_man:` | :lotus_position_woman: `:lotus_position_woman:` |
+| :love_you_gesture: `:love_you_gesture:` | :flat_shoe: `:flat_shoe:` | :mage: `:mage:` |
+| :mage_man: `:mage_man:` | :mage_woman: `:mage_woman:` | :man_in_manual_wheelchair: `:man_in_manual_wheelchair:` |
+| :man_in_motorized_wheelchair: `:man_in_motorized_wheelchair:` | :man_with_probing_cane: `:man_with_probing_cane:` | :mechanic: `:mechanic:` |
+| :mermaid: `:mermaid:` | :merman: `:merman:` | :merperson: `:merperson:` |
+| :monocle_face: `:monocle_face:` | :ng_man: `:ng_man:` | :ng_woman: `:ng_woman:` |
+| :office_worker: `:office_worker:` | :ok_person: `:ok_person:` | :older_adult: `:older_adult:` |
+| :one_piece_swimsuit: `:one_piece_swimsuit:` | :palms_up_together: `:palms_up_together:` | :partying_face: `:partying_face:` |
+| :people_holding_hands: `:people_holding_hands:` | :person_bald: `:person_bald:` | :person_curly_hair: `:person_curly_hair:` |
+| :person_in_manual_wheelchair: `:person_in_manual_wheelchair:` | :person_in_motorized_wheelchair: `:person_in_motorized_wheelchair:` | :person_red_hair: `:person_red_hair:` |
+| :person_white_hair: `:person_white_hair:` | :person_with_probing_cane: `:person_with_probing_cane:` | :person_with_turban: `:person_with_turban:` |
+| :pilot: `:pilot:` | :pleading_face: `:pleading_face:` | :police_officer: `:police_officer:` |
+| :pouting_face: `:pouting_face:` | :raised_eyebrow: `:raised_eyebrow:` | :raised_hand: `:raised_hand:` |
+| :raising_hand: `:raising_hand:` | :runner: `:runner:` | :sassy_man: `:sassy_man:` |
+| :sassy_woman: `:sassy_woman:` | :sauna_man: `:sauna_man:` | :sauna_person: `:sauna_person:` |
+| :sauna_woman: `:sauna_woman:` | :scientist: `:scientist:` | :shrug: `:shrug:` |
+| :shushing_face: `:shushing_face:` | :singer: `:singer:` | :smiling_face_with_three_hearts: `:smiling_face_with_three_hearts:` |
+| :standing_man: `:standing_man:` | :standing_person: `:standing_person:` | :standing_woman: `:standing_woman:` |
+| :student: `:student:` | :superhero: `:superhero:` | :superhero_man: `:superhero_man:` |
+| :superhero_woman: `:superhero_woman:` | :supervillain: `:supervillain:` | :supervillain_man: `:supervillain_man:` |
+| :supervillain_woman: `:supervillain_woman:` | :surfer: `:surfer:` | :suspect: `:suspect:` |
+| :swimmer: `:swimmer:` | :teacher: `:teacher:` | :technologist: `:technologist:` |
+| :thumbsdown: `:thumbsdown:` | :thumbsup: `:thumbsup:` | :tipping_hand_person: `:tipping_hand_person:` |
+| :trollface: `:trollface:` | :vampire: `:vampire:` | :vampire_man: `:vampire_man:` |
+| :vampire_woman: `:vampire_woman:` | :vomiting_face: `:vomiting_face:` | :white_haired_man: `:white_haired_man:` |
+| :white_haired_woman: `:white_haired_woman:` | :woman_dancing: `:woman_dancing:` | :woman_in_manual_wheelchair: `:woman_in_manual_wheelchair:` |
+| :woman_in_motorized_wheelchair: `:woman_in_motorized_wheelchair:` | :woman_with_headscarf: `:woman_with_headscarf:` | :woman_with_probing_cane: `:woman_with_probing_cane:` |
+| :woozy_face: `:woozy_face:` | :yawning_face: `:yawning_face:` | :zany_face: `:zany_face:` |
+| :zombie: `:zombie:` | :zombie_man: `:zombie_man:` | :zombie_woman: `:zombie_woman:` |
+| :guard: `:guard:` | :red_haired_man: `:red_haired_man:` | :red_haired_woman: `:red_haired_woman:` |
+| :leg: `:leg:` | :hurtrealbad: `:hurtrealbad:` | :godmode: `:godmode:` |
+| :feelsgood: `:feelsgood:` | :finnadie: `:finnadie:` | :goberserk: `:goberserk:` |
+| :rage1: `:rage1:` | :rage2: `:rage2:` | :rage3: `:rage3:` |
+| :rage4: `:rage4:` | :fist: `:fist:` | :fu: `:fu:` |
+| :haircut: `:haircut:` 
 
 # Places
 
@@ -460,7 +538,11 @@
 | :sunrise_over_mountains: `:sunrise_over_mountains:` | :stars: `:stars:` | :sparkler: `:sparkler:` |
 | :fireworks: `:fireworks:` | :city_sunrise: `:city_sunrise:` | :city_sunset: `:city_sunset:` |
 | :cityscape: `:cityscape:` | :night_with_stars: `:night_with_stars:` | :milky_way: `:milky_way:` |
-| :bridge_at_night: `:bridge_at_night:` | :foggy: `:foggy:` 
+| :bridge_at_night: `:bridge_at_night:` | :foggy: `:foggy:` | :unordered: `:unordered:` |
+| :rowboat: `:rowboat:` | :sled: `:sled:` | :red_car: `:red_car:` |
+| :auto_rickshaw: `:auto_rickshaw:` | :basecamp: `:basecamp:` | :basecampy: `:basecampy:` |
+| :bicyclist: `:bicyclist:` | :hindu_temple: `:hindu_temple:` | :ringed_planet: `:ringed_planet:` |
+| :sailboat: `:sailboat:` | :skateboard: `:skateboard:` 
 
 # Symbols
 
@@ -556,5 +638,15 @@
 | :clock330: `:clock330:` | :clock430: `:clock430:` | :clock530: `:clock530:` |
 | :clock630: `:clock630:` | :clock730: `:clock730:` | :clock830: `:clock830:` |
 | :clock930: `:clock930:` | :clock1030: `:clock1030:` | :clock1130: `:clock1130:` |
-| :clock1230: `:clock1230:` 
+| :clock1230: `:clock1230:` | :unordered: `:unordered:` | :brown_heart: `:brown_heart:` |
+| :atom: `:atom:` | :blue_square: `:blue_square:` | :brown_circle: `:brown_circle:` |
+| :brown_square: `:brown_square:` | :eject_button: `:eject_button:` | :electron: `:electron:` |
+| :female_sign: `:female_sign:` | :male_sign: `:male_sign:` | :green_circle: `:green_circle:` |
+| :green_square: `:green_square:` | :heavy_exclamation_mark: `:heavy_exclamation_mark:` | :infinity: `:infinity:` |
+| :medical_symbol: `:medical_symbol:` | :octocat: `:octocat:` | :orange: `:orange:` |
+| :orange_circle: `:orange_circle:` | :orange_heart: `:orange_heart:` | :orange_square: `:orange_square:` |
+| :purple_circle: `:purple_circle:` | :purple_square: `:purple_square:` | :red_square: `:red_square:` |
+| :white_heart: `:white_heart:` | :yellow_circle: `:yellow_circle:` | :yellow_square: `:yellow_square:` |
+| :left_speech_bubble: `:left_speech_bubble:` | :diving_mask: `:diving_mask:` | :dna: `:dna:` |
+| :lacrosse: `:lacrosse:` | :guide_dog: `:guide_dog:` | :service_dog: `:service_dog:` |
 
