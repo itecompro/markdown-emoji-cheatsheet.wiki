@@ -1,6 +1,6 @@
 :warning: If you see any emoji in the wrong categories or in the wrong order/place, please see [How to change](https://github.com/itecompro/markdown-emoji-cheatsheet#how-to-change). It will be fixed.
 
-# Categories
+## Categories
 - [Activities](#Activities)
 - [Flags](#Flags)
 - [Food](#Food)
@@ -10,7 +10,7 @@
 - [Places](#Places)
 - [Symbols](#Symbols)
 
-## Activities
+### Activities
 
 |   |   |   |
 |---|---|---|
@@ -49,7 +49,7 @@
 | :dart: `:dart:` | :bowling: `:bowling:` | :video_game: `:video_game:` |
 | :slot_machine: `:slot_machine:` 
 
-## Flags
+### Flags
 
 |   |   |   |
 |---|---|---|
@@ -144,7 +144,7 @@
 | :vietnam: `:vietnam:` | :wallis_futuna: `:wallis_futuna:` | :western_sahara: `:western_sahara:` |
 | :yemen: `:yemen:` | :zambia: `:zambia:` | :zimbabwe: `:zimbabwe:` |
 
-## Food
+### Food
 
 |   |   |   |
 |---|---|---|
@@ -187,7 +187,7 @@
 | :chopsticks: `:chopsticks:` | :spoon: `:spoon:` | :fork_and_knife: `:fork_and_knife:` |
 | :plate_with_cutlery: `:plate_with_cutlery:` 
 
-## Nature
+### Nature
 
 |   |   |   |
 |---|---|---|
@@ -255,7 +255,7 @@
 | :fog: `:fog:` | :ocean: `:ocean:` | :droplet: `:droplet:` |
 | :sweat_drops: `:sweat_drops:` | :umbrella: `:umbrella:` 
 
-## Objects
+### Objects
 
 |   |   |   |
 |---|---|---|
@@ -334,7 +334,7 @@
 | :kite: `:kite:` | :parachute: `:parachute:` | :nazar_amulet: `:nazar_amulet:` |
 | :bone: `:bone:` | :brain: `:brain:` | :fire_extinguisher: `:fire_extinguisher:` |
 
-## People
+### People
 
 |   |   |   |
 |---|---|---|
@@ -499,7 +499,7 @@
 | :dark_sunglasses: `:dark_sunglasses:` | :closed_umbrella: `:closed_umbrella:` | :open_umbrella: `:open_umbrella:` |
 | :shipit: `:shipit:` | :trollface: `:trollface:` 
 
-## Places
+### Places
 
 |   |   |   |
 |---|---|---|
@@ -546,7 +546,7 @@
 | :city_sunset: `:city_sunset:` | :cityscape: `:cityscape:` | :night_with_stars: `:night_with_stars:` |
 | :milky_way: `:milky_way:` | :bridge_at_night: `:bridge_at_night:` | :foggy: `:foggy:` |
 
-## Symbols
+### Symbols
 
 |   |   |   |
 |---|---|---|
