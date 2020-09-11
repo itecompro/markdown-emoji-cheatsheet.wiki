@@ -1,5 +1,6 @@
 If you see `unordered` somewhere, any items after that are not in the right place and need to be replaced. Please see [How to change](https://github.com/itecompro/markdown-emoji-cheatsheet#how-to-change).
 
+# Categories
 - [Activities](#Activities)
 - [Flags](#Flags)
 - [Food](#Food)
@@ -9,7 +10,7 @@ If you see `unordered` somewhere, any items after that are not in the right plac
 - [Places](#Places)
 - [Symbols](#Symbols)
 
-# Activities
+## Activities
 
 |   |   |   |
 |---|---|---|
@@ -46,7 +47,7 @@ If you see `unordered` somewhere, any items after that are not in the right plac
 | :game_die: `:game_die:` | :dart: `:dart:` | :bowling: `:bowling:` |
 | :video_game: `:video_game:` | :slot_machine: `:slot_machine:` 
 
-# Flags
+## Flags
 
 |   |   |   |
 |---|---|---|
@@ -141,7 +142,7 @@ If you see `unordered` somewhere, any items after that are not in the right plac
 | :vietnam: `:vietnam:` | :wallis_futuna: `:wallis_futuna:` | :western_sahara: `:western_sahara:` |
 | :yemen: `:yemen:` | :zambia: `:zambia:` | :zimbabwe: `:zimbabwe:` |
 
-# Food
+## Food
 
 |   |   |   |
 |---|---|---|
@@ -183,7 +184,7 @@ If you see `unordered` somewhere, any items after that are not in the right plac
 | :champagne: `:champagne:` | :chopsticks: `:chopsticks:` | :spoon: `:spoon:` |
 | :fork_and_knife: `:fork_and_knife:` | :plate_with_cutlery: `:plate_with_cutlery:` 
 
-# Nature
+## Nature
 
 |   |   |   |
 |---|---|---|
@@ -250,7 +251,7 @@ If you see `unordered` somewhere, any items after that are not in the right plac
 | :tornado: `:tornado:` | :fog: `:fog:` | :ocean: `:ocean:` |
 | :droplet: `:droplet:` | :sweat_drops: `:sweat_drops:` | :umbrella: `:umbrella:` |
 
-# Objects
+## Objects
 
 |   |   |   |
 |---|---|---|
@@ -332,7 +333,7 @@ If you see `unordered` somewhere, any items after that are not in the right plac
 | :nazar_amulet: `:nazar_amulet:` | :probing_cane: `:probing_cane:` | :safety_vest: `:safety_vest:` |
 | :soap: `:soap:` | :stethoscope: `:stethoscope:` 
 
-# People
+## People
 
 |   |   |   |
 |---|---|---|
@@ -497,7 +498,7 @@ If you see `unordered` somewhere, any items after that are not in the right plac
 | :rage4: `:rage4:` | :fist: `:fist:` | :fu: `:fu:` |
 | :haircut: `:haircut:` 
 
-# Places
+## Places
 
 |   |   |   |
 |---|---|---|
@@ -546,7 +547,7 @@ If you see `unordered` somewhere, any items after that are not in the right plac
 | :bicyclist: `:bicyclist:` | :hindu_temple: `:hindu_temple:` | :ringed_planet: `:ringed_planet:` |
 | :sailboat: `:sailboat:` | :skateboard: `:skateboard:` 
 
-# Symbols
+## Symbols
 
 |   |   |   |
 |---|---|---|
