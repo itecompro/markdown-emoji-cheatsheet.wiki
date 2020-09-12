@@ -1,4 +1,4 @@
-:warning: If you see any emojis in the wrong category or in the wrong order/place, please see [How to change](https://github.com/itecompro/markdown-emoji-cheatsheet#how-to-change). It will be fixed.
+:yellow_circle: For any changes, please open an issue.
 
 ## Categories
 - [Activities](#Activities)
