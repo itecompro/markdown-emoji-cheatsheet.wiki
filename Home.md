@@ -1,4 +1,4 @@
-:yellow_circle: For any changes, please open an issue.
+:yellow_circle: For any changes, please open an issue!
 
 ## Categories
 - [Nature](#Nature)
