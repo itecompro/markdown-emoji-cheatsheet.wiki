@@ -1,53 +1,125 @@
 :yellow_circle: For any changes, please open an issue.
 
 ## Categories
-- [Activities](#Activities)
-- [Flags](#Flags)
-- [Food](#Food)
 - [Nature](#Nature)
-- [Objects](#Objects)
+- [Food](#Food)
+- [Flags](#Flags)
 - [People](#People)
-- [Places](#Places)
+- [Activities](#Activities)
+- [Objects](#Objects)
 - [Symbols](#Symbols)
+- [Places](#Places)
 
-### Activities
+### Nature
 
 |   |   |   |
 |---|---|---|
-| :soccer: `:soccer:` | :basketball: `:basketball:` | :football: `:football:` |
-| :baseball: `:baseball:` | :softball: `:softball:` | :tennis: `:tennis:` |
-| :volleyball: `:volleyball:` | :rugby_football: `:rugby_football:` | :8ball: `:8ball:` |
-| :ping_pong: `:ping_pong:` | :badminton: `:badminton:` | :goal_net: `:goal_net:` |
-| :ice_hockey: `:ice_hockey:` | :field_hockey: `:field_hockey:` | :cricket_game: `:cricket_game:` |
-| :lacrosse: `:lacrosse:` | :golf: `:golf:` | :bow_and_arrow: `:bow_and_arrow:` |
-| :fishing_pole_and_fish: `:fishing_pole_and_fish:` | :boxing_glove: `:boxing_glove:` | :martial_arts_uniform: `:martial_arts_uniform:` |
-| :ice_skate: `:ice_skate:` | :ski: `:ski:` | :skier: `:skier:` |
-| :snowboarder: `:snowboarder:` | :weight_lifting: `:weight_lifting:` | :weight_lifting_woman: `:weight_lifting_woman:` |
-| :weight_lifting_man: `:weight_lifting_man:` | :person_fencing: `:person_fencing:` | :wrestling: `:wrestling:` |
-| :women_wrestling: `:women_wrestling:` | :men_wrestling: `:men_wrestling:` | :cartwheeling: `:cartwheeling:` |
-| :woman_cartwheeling: `:woman_cartwheeling:` | :man_cartwheeling: `:man_cartwheeling:` | :basketball_woman: `:basketball_woman:` |
-| :basketball_man: `:basketball_man:` | :handball_person: `:handball_person:` | :woman_playing_handball: `:woman_playing_handball:` |
-| :man_playing_handball: `:man_playing_handball:` | :golfing_woman: `:golfing_woman:` | :golfing_man: `:golfing_man:` |
-| :climbing: `:climbing:` | :climbing_woman: `:climbing_woman:` | :climbing_man: `:climbing_man:` |
-| :surfer: `:surfer:` | :surfing_woman: `:surfing_woman:` | :surfing_man: `:surfing_man:` |
-| :swimmer: `:swimmer:` | :swimming_woman: `:swimming_woman:` | :swimming_man: `:swimming_man:` |
-| :water_polo: `:water_polo:` | :woman_playing_water_polo: `:woman_playing_water_polo:` | :man_playing_water_polo: `:man_playing_water_polo:` |
-| :rowing_woman: `:rowing_woman:` | :rowing_man: `:rowing_man:` | :bouncing_ball_person: `:bouncing_ball_person:` |
-| :bouncing_ball_woman: `:bouncing_ball_woman:` | :bouncing_ball_man: `:bouncing_ball_man:` | :horse_racing: `:horse_racing:` |
-| :bicyclist: `:bicyclist:` | :biking_woman: `:biking_woman:` | :biking_man: `:biking_man:` |
-| :mountain_bicyclist: `:mountain_bicyclist:` | :mountain_biking_woman: `:mountain_biking_woman:` | :mountain_biking_man: `:mountain_biking_man:` |
-| :golfing: `:golfing:` | :running_shirt_with_sash: `:running_shirt_with_sash:` | :medal_sports: `:medal_sports:` |
-| :medal_military: `:medal_military:` | :1st_place_medal: `:1st_place_medal:` | :2nd_place_medal: `:2nd_place_medal:` |
-| :3rd_place_medal: `:3rd_place_medal:` | :trophy: `:trophy:` | :rosette: `:rosette:` |
-| :reminder_ribbon: `:reminder_ribbon:` | :ticket: `:ticket:` | :tickets: `:tickets:` |
-| :circus_tent: `:circus_tent:` | :juggling_person: `:juggling_person:` | :woman_juggling: `:woman_juggling:` |
-| :man_juggling: `:man_juggling:` | :performing_arts: `:performing_arts:` | :art: `:art:` |
-| :clapper: `:clapper:` | :microphone: `:microphone:` | :headphones: `:headphones:` |
-| :musical_score: `:musical_score:` | :musical_keyboard: `:musical_keyboard:` | :drum: `:drum:` |
-| :saxophone: `:saxophone:` | :trumpet: `:trumpet:` | :guitar: `:guitar:` |
-| :violin: `:violin:` | :banjo: `:banjo:` | :game_die: `:game_die:` |
-| :dart: `:dart:` | :bowling: `:bowling:` | :video_game: `:video_game:` |
-| :slot_machine: `:slot_machine:` 
+| :badger: `:badger:` | :dog: `:dog:` | :cat: `:cat:` |
+| :mouse: `:mouse:` | :hamster: `:hamster:` | :rabbit: `:rabbit:` |
+| :fox_face: `:fox_face:` | :raccoon: `:raccoon:` | :bear: `:bear:` |
+| :panda_face: `:panda_face:` | :koala: `:koala:` | :tiger: `:tiger:` |
+| :lion: `:lion:` | :cow: `:cow:` | :hippopotamus: `:hippopotamus:` |
+| :pig: `:pig:` | :pig_nose: `:pig_nose:` | :frog: `:frog:` |
+| :hedgehog: `:hedgehog:` | :monkey_face: `:monkey_face:` | :see_no_evil: `:see_no_evil:` |
+| :hear_no_evil: `:hear_no_evil:` | :speak_no_evil: `:speak_no_evil:` | :monkey: `:monkey:` |
+| :flamingo: `:flamingo:` | :chicken: `:chicken:` | :penguin: `:penguin:` |
+| :bird: `:bird:` | :baby_chick: `:baby_chick:` | :hatching_chick: `:hatching_chick:` |
+| :hatched_chick: `:hatched_chick:` | :honeybee: `:honeybee:` | :mosquito: `:mosquito:` |
+| :cricket: `:cricket:` | :duck: `:duck:` | :eagle: `:eagle:` |
+| :owl: `:owl:` | :bat: `:bat:` | :wolf: `:wolf:` |
+| :boar: `:boar:` | :zebra: `:zebra:` | :horse: `:horse:` |
+| :unicorn: `:unicorn:` | :bee: `:bee:` | :bug: `:bug:` |
+| :butterfly: `:butterfly:` | :parrot: `:parrot:` | :peacock: `:peacock:` |
+| :swan: `:swan:` | :snail: `:snail:` | :shell: `:shell:` |
+| :beetle: `:beetle:` | :ant: `:ant:` | :spider: `:spider:` |
+| :spider_web: `:spider_web:` | :t-rex: `:t-rex:` | :sauropod: `:sauropod:` |
+| :turtle: `:turtle:` | :snake: `:snake:` | :lizard: `:lizard:` |
+| :scorpion: `:scorpion:` | :lobster: `:lobster:` | :crab: `:crab:` |
+| :squid: `:squid:` | :octopus: `:octopus:` | :shrimp: `:shrimp:` |
+| :oyster: `:oyster:` | :tropical_fish: `:tropical_fish:` | :fish: `:fish:` |
+| :blowfish: `:blowfish:` | :dolphin: `:dolphin:` | :flipper: `:flipper:` |
+| :shark: `:shark:` | :whale: `:whale:` | :whale2: `:whale2:` |
+| :crocodile: `:crocodile:` | :leopard: `:leopard:` | :tiger2: `:tiger2:` |
+| :water_buffalo: `:water_buffalo:` | :ox: `:ox:` | :cow2: `:cow2:` |
+| :deer: `:deer:` | :dromedary_camel: `:dromedary_camel:` | :camel: `:camel:` |
+| :llama: `:llama:` | :elephant: `:elephant:` | :rhinoceros: `:rhinoceros:` |
+| :gorilla: `:gorilla:` | :orangutan: `:orangutan:` | :racehorse: `:racehorse:` |
+| :pig2: `:pig2:` | :goat: `:goat:` | :ram: `:ram:` |
+| :sheep: `:sheep:` | :dog2: `:dog2:` | :poodle: `:poodle:` |
+| :cat2: `:cat2:` | :rooster: `:rooster:` | :turkey: `:turkey:` |
+| :dove: `:dove:` | :rabbit2: `:rabbit2:` | :mouse2: `:mouse2:` |
+| :rat: `:rat:` | :chipmunk: `:chipmunk:` | :skunk: `:skunk:` |
+| :sloth: `:sloth:` | :otter: `:otter:` | :kangaroo: `:kangaroo:` |
+| :giraffe: `:giraffe:` | :feet: `:feet:` | :paw_prints: `:paw_prints:` |
+| :dragon: `:dragon:` | :dragon_face: `:dragon_face:` | :cactus: `:cactus:` |
+| :christmas_tree: `:christmas_tree:` | :evergreen_tree: `:evergreen_tree:` | :deciduous_tree: `:deciduous_tree:` |
+| :palm_tree: `:palm_tree:` | :seedling: `:seedling:` | :herb: `:herb:` |
+| :shamrock: `:shamrock:` | :four_leaf_clover: `:four_leaf_clover:` | :bamboo: `:bamboo:` |
+| :tanabata_tree: `:tanabata_tree:` | :leaves: `:leaves:` | :leafy_green: `:leafy_green:` |
+| :fallen_leaf: `:fallen_leaf:` | :maple_leaf: `:maple_leaf:` | :mushroom: `:mushroom:` |
+| :ear_of_rice: `:ear_of_rice:` | :bouquet: `:bouquet:` | :tulip: `:tulip:` |
+| :rose: `:rose:` | :wilted_flower: `:wilted_flower:` | :sunflower: `:sunflower:` |
+| :blossom: `:blossom:` | :cherry_blossom: `:cherry_blossom:` | :hibiscus: `:hibiscus:` |
+| :ringed_planet: `:ringed_planet:` | :earth_americas: `:earth_americas:` | :earth_africa: `:earth_africa:` |
+| :earth_asia: `:earth_asia:` | :full_moon: `:full_moon:` | :waning_gibbous_moon: `:waning_gibbous_moon:` |
+| :last_quarter_moon: `:last_quarter_moon:` | :waning_crescent_moon: `:waning_crescent_moon:` | :new_moon: `:new_moon:` |
+| :waxing_gibbous_moon: `:waxing_gibbous_moon:` | :waxing_crescent_moon: `:waxing_crescent_moon:` | :first_quarter_moon: `:first_quarter_moon:` |
+| :moon: `:moon:` | :new_moon_with_face: `:new_moon_with_face:` | :full_moon_with_face: `:full_moon_with_face:` |
+| :sun_with_face: `:sun_with_face:` | :first_quarter_moon_with_face: `:first_quarter_moon_with_face:` | :last_quarter_moon_with_face: `:last_quarter_moon_with_face:` |
+| :crescent_moon: `:crescent_moon:` | :dizzy: `:dizzy:` | :star: `:star:` |
+| :star2: `:star2:` | :sparkles: `:sparkles:` | :zap: `:zap:` |
+| :fire: `:fire:` | :boom: `:boom:` | :collision: `:collision:` |
+| :comet: `:comet:` | :sunny: `:sunny:` | :sun_behind_small_cloud: `:sun_behind_small_cloud:` |
+| :partly_sunny: `:partly_sunny:` | :sun_behind_large_cloud: `:sun_behind_large_cloud:` | :sun_behind_rain_cloud: `:sun_behind_rain_cloud:` |
+| :rainbow: `:rainbow:` | :cloud: `:cloud:` | :cloud_with_rain: `:cloud_with_rain:` |
+| :cloud_with_lightning_and_rain: `:cloud_with_lightning_and_rain:` | :cloud_with_lightning: `:cloud_with_lightning:` | :cloud_with_snow: `:cloud_with_snow:` |
+| :snowman_with_snow: `:snowman_with_snow:` | :snowman: `:snowman:` | :snowflake: `:snowflake:` |
+| :wind_face: `:wind_face:` | :dash: `:dash:` | :tornado: `:tornado:` |
+| :fog: `:fog:` | :ocean: `:ocean:` | :droplet: `:droplet:` |
+| :sweat_drops: `:sweat_drops:` | :umbrella: `:umbrella:` 
+
+### Food
+
+|   |   |   |
+|---|---|---|
+| :coconut: `:coconut:` | :green_apple: `:green_apple:` | :apple: `:apple:` |
+| :pear: `:pear:` | :orange: `:orange:` | :tangerine: `:tangerine:` |
+| :lemon: `:lemon:` | :banana: `:banana:` | :mango: `:mango:` |
+| :watermelon: `:watermelon:` | :grapes: `:grapes:` | :strawberry: `:strawberry:` |
+| :melon: `:melon:` | :cherries: `:cherries:` | :peach: `:peach:` |
+| :mandarin: `:mandarin:` | :pineapple: `:pineapple:` | :kiwi_fruit: `:kiwi_fruit:` |
+| :avocado: `:avocado:` | :tomato: `:tomato:` | :onion: `:onion:` |
+| :garlic: `:garlic:` | :eggplant: `:eggplant:` | :cucumber: `:cucumber:` |
+| :carrot: `:carrot:` | :corn: `:corn:` | :hot_pepper: `:hot_pepper:` |
+| :potato: `:potato:` | :sweet_potato: `:sweet_potato:` | :broccoli: `:broccoli:` |
+| :chestnut: `:chestnut:` | :peanuts: `:peanuts:` | :honey_pot: `:honey_pot:` |
+| :fortune_cookie: `:fortune_cookie:` | :croissant: `:croissant:` | :bagel: `:bagel:` |
+| :pretzel: `:pretzel:` | :waffle: `:waffle:` | :bread: `:bread:` |
+| :baguette_bread: `:baguette_bread:` | :cheese: `:cheese:` | :butter: `:butter:` |
+| :egg: `:egg:` | :fried_egg: `:fried_egg:` | :bacon: `:bacon:` |
+| :pancakes: `:pancakes:` | :pie: `:pie:` | :moon_cake: `:moon_cake:` |
+| :fried_shrimp: `:fried_shrimp:` | :poultry_leg: `:poultry_leg:` | :meat_on_bone: `:meat_on_bone:` |
+| :cut_of_meat: `:cut_of_meat:` | :pizza: `:pizza:` | :hotdog: `:hotdog:` |
+| :hamburger: `:hamburger:` | :fries: `:fries:` | :cup_with_straw: `:cup_with_straw:` |
+| :stuffed_flatbread: `:stuffed_flatbread:` | :taco: `:taco:` | :burrito: `:burrito:` |
+| :sandwich: `:sandwich:` | :green_salad: `:green_salad:` | :shallow_pan_of_food: `:shallow_pan_of_food:` |
+| :spaghetti: `:spaghetti:` | :falafel: `:falafel:` | :ramen: `:ramen:` |
+| :bowl_with_spoon: `:bowl_with_spoon:` | :stew: `:stew:` | :canned_food: `:canned_food:` |
+| :mate: `:mate:` | :fish_cake: `:fish_cake:` | :sushi: `:sushi:` |
+| :bento: `:bento:` | :curry: `:curry:` | :dumpling: `:dumpling:` |
+| :takeout_box: `:takeout_box:` | :rice: `:rice:` | :rice_ball: `:rice_ball:` |
+| :rice_cracker: `:rice_cracker:` | :oden: `:oden:` | :dango: `:dango:` |
+| :shaved_ice: `:shaved_ice:` | :ice_cream: `:ice_cream:` | :icecream: `:icecream:` |
+| :cupcake: `:cupcake:` | :cake: `:cake:` | :birthday: `:birthday:` |
+| :custard: `:custard:` | :lollipop: `:lollipop:` | :candy: `:candy:` |
+| :chocolate_bar: `:chocolate_bar:` | :popcorn: `:popcorn:` | :doughnut: `:doughnut:` |
+| :cookie: `:cookie:` | :salt: `:salt:` | :milk_glass: `:milk_glass:` |
+| :baby_bottle: `:baby_bottle:` | :coffee: `:coffee:` | :tea: `:tea:` |
+| :sake: `:sake:` | :beer: `:beer:` | :beers: `:beers:` |
+| :clinking_glasses: `:clinking_glasses:` | :wine_glass: `:wine_glass:` | :tumbler_glass: `:tumbler_glass:` |
+| :cocktail: `:cocktail:` | :tropical_drink: `:tropical_drink:` | :champagne: `:champagne:` |
+| :chopsticks: `:chopsticks:` | :spoon: `:spoon:` | :fork_and_knife: `:fork_and_knife:` |
+| :plate_with_cutlery: `:plate_with_cutlery:` 
 
 ### Flags
 
@@ -143,196 +215,6 @@
 | :vatican_city: `:vatican_city:` | :venezuela: `:venezuela:` | :vietnam: `:vietnam:` |
 | :wales: `:wales:` | :wallis_futuna: `:wallis_futuna:` | :western_sahara: `:western_sahara:` |
 | :yemen: `:yemen:` | :zambia: `:zambia:` | :zimbabwe: `:zimbabwe:` |
-
-### Food
-
-|   |   |   |
-|---|---|---|
-| :coconut: `:coconut:` | :green_apple: `:green_apple:` | :apple: `:apple:` |
-| :pear: `:pear:` | :orange: `:orange:` | :tangerine: `:tangerine:` |
-| :lemon: `:lemon:` | :banana: `:banana:` | :mango: `:mango:` |
-| :watermelon: `:watermelon:` | :grapes: `:grapes:` | :strawberry: `:strawberry:` |
-| :melon: `:melon:` | :cherries: `:cherries:` | :peach: `:peach:` |
-| :mandarin: `:mandarin:` | :pineapple: `:pineapple:` | :kiwi_fruit: `:kiwi_fruit:` |
-| :avocado: `:avocado:` | :tomato: `:tomato:` | :onion: `:onion:` |
-| :garlic: `:garlic:` | :eggplant: `:eggplant:` | :cucumber: `:cucumber:` |
-| :carrot: `:carrot:` | :corn: `:corn:` | :hot_pepper: `:hot_pepper:` |
-| :potato: `:potato:` | :sweet_potato: `:sweet_potato:` | :broccoli: `:broccoli:` |
-| :chestnut: `:chestnut:` | :peanuts: `:peanuts:` | :honey_pot: `:honey_pot:` |
-| :fortune_cookie: `:fortune_cookie:` | :croissant: `:croissant:` | :bagel: `:bagel:` |
-| :pretzel: `:pretzel:` | :waffle: `:waffle:` | :bread: `:bread:` |
-| :baguette_bread: `:baguette_bread:` | :cheese: `:cheese:` | :butter: `:butter:` |
-| :egg: `:egg:` | :fried_egg: `:fried_egg:` | :bacon: `:bacon:` |
-| :pancakes: `:pancakes:` | :pie: `:pie:` | :moon_cake: `:moon_cake:` |
-| :fried_shrimp: `:fried_shrimp:` | :poultry_leg: `:poultry_leg:` | :meat_on_bone: `:meat_on_bone:` |
-| :cut_of_meat: `:cut_of_meat:` | :pizza: `:pizza:` | :hotdog: `:hotdog:` |
-| :hamburger: `:hamburger:` | :fries: `:fries:` | :cup_with_straw: `:cup_with_straw:` |
-| :stuffed_flatbread: `:stuffed_flatbread:` | :taco: `:taco:` | :burrito: `:burrito:` |
-| :sandwich: `:sandwich:` | :green_salad: `:green_salad:` | :shallow_pan_of_food: `:shallow_pan_of_food:` |
-| :spaghetti: `:spaghetti:` | :falafel: `:falafel:` | :ramen: `:ramen:` |
-| :bowl_with_spoon: `:bowl_with_spoon:` | :stew: `:stew:` | :canned_food: `:canned_food:` |
-| :mate: `:mate:` | :fish_cake: `:fish_cake:` | :sushi: `:sushi:` |
-| :bento: `:bento:` | :curry: `:curry:` | :dumpling: `:dumpling:` |
-| :takeout_box: `:takeout_box:` | :rice: `:rice:` | :rice_ball: `:rice_ball:` |
-| :rice_cracker: `:rice_cracker:` | :oden: `:oden:` | :dango: `:dango:` |
-| :shaved_ice: `:shaved_ice:` | :ice_cream: `:ice_cream:` | :icecream: `:icecream:` |
-| :cupcake: `:cupcake:` | :cake: `:cake:` | :birthday: `:birthday:` |
-| :custard: `:custard:` | :lollipop: `:lollipop:` | :candy: `:candy:` |
-| :chocolate_bar: `:chocolate_bar:` | :popcorn: `:popcorn:` | :doughnut: `:doughnut:` |
-| :cookie: `:cookie:` | :salt: `:salt:` | :milk_glass: `:milk_glass:` |
-| :baby_bottle: `:baby_bottle:` | :coffee: `:coffee:` | :tea: `:tea:` |
-| :sake: `:sake:` | :beer: `:beer:` | :beers: `:beers:` |
-| :clinking_glasses: `:clinking_glasses:` | :wine_glass: `:wine_glass:` | :tumbler_glass: `:tumbler_glass:` |
-| :cocktail: `:cocktail:` | :tropical_drink: `:tropical_drink:` | :champagne: `:champagne:` |
-| :chopsticks: `:chopsticks:` | :spoon: `:spoon:` | :fork_and_knife: `:fork_and_knife:` |
-| :plate_with_cutlery: `:plate_with_cutlery:` 
-
-### Nature
-
-|   |   |   |
-|---|---|---|
-| :badger: `:badger:` | :dog: `:dog:` | :cat: `:cat:` |
-| :mouse: `:mouse:` | :hamster: `:hamster:` | :rabbit: `:rabbit:` |
-| :fox_face: `:fox_face:` | :raccoon: `:raccoon:` | :bear: `:bear:` |
-| :panda_face: `:panda_face:` | :koala: `:koala:` | :tiger: `:tiger:` |
-| :lion: `:lion:` | :cow: `:cow:` | :hippopotamus: `:hippopotamus:` |
-| :pig: `:pig:` | :pig_nose: `:pig_nose:` | :frog: `:frog:` |
-| :hedgehog: `:hedgehog:` | :monkey_face: `:monkey_face:` | :see_no_evil: `:see_no_evil:` |
-| :hear_no_evil: `:hear_no_evil:` | :speak_no_evil: `:speak_no_evil:` | :monkey: `:monkey:` |
-| :flamingo: `:flamingo:` | :chicken: `:chicken:` | :penguin: `:penguin:` |
-| :bird: `:bird:` | :baby_chick: `:baby_chick:` | :hatching_chick: `:hatching_chick:` |
-| :hatched_chick: `:hatched_chick:` | :honeybee: `:honeybee:` | :mosquito: `:mosquito:` |
-| :cricket: `:cricket:` | :duck: `:duck:` | :eagle: `:eagle:` |
-| :owl: `:owl:` | :bat: `:bat:` | :wolf: `:wolf:` |
-| :boar: `:boar:` | :zebra: `:zebra:` | :horse: `:horse:` |
-| :unicorn: `:unicorn:` | :bee: `:bee:` | :bug: `:bug:` |
-| :butterfly: `:butterfly:` | :parrot: `:parrot:` | :peacock: `:peacock:` |
-| :swan: `:swan:` | :snail: `:snail:` | :shell: `:shell:` |
-| :beetle: `:beetle:` | :ant: `:ant:` | :spider: `:spider:` |
-| :spider_web: `:spider_web:` | :t-rex: `:t-rex:` | :sauropod: `:sauropod:` |
-| :turtle: `:turtle:` | :snake: `:snake:` | :lizard: `:lizard:` |
-| :scorpion: `:scorpion:` | :lobster: `:lobster:` | :crab: `:crab:` |
-| :squid: `:squid:` | :octopus: `:octopus:` | :shrimp: `:shrimp:` |
-| :oyster: `:oyster:` | :tropical_fish: `:tropical_fish:` | :fish: `:fish:` |
-| :blowfish: `:blowfish:` | :dolphin: `:dolphin:` | :flipper: `:flipper:` |
-| :shark: `:shark:` | :whale: `:whale:` | :whale2: `:whale2:` |
-| :crocodile: `:crocodile:` | :leopard: `:leopard:` | :tiger2: `:tiger2:` |
-| :water_buffalo: `:water_buffalo:` | :ox: `:ox:` | :cow2: `:cow2:` |
-| :deer: `:deer:` | :dromedary_camel: `:dromedary_camel:` | :camel: `:camel:` |
-| :llama: `:llama:` | :elephant: `:elephant:` | :rhinoceros: `:rhinoceros:` |
-| :gorilla: `:gorilla:` | :orangutan: `:orangutan:` | :racehorse: `:racehorse:` |
-| :pig2: `:pig2:` | :goat: `:goat:` | :ram: `:ram:` |
-| :sheep: `:sheep:` | :dog2: `:dog2:` | :poodle: `:poodle:` |
-| :cat2: `:cat2:` | :rooster: `:rooster:` | :turkey: `:turkey:` |
-| :dove: `:dove:` | :rabbit2: `:rabbit2:` | :mouse2: `:mouse2:` |
-| :rat: `:rat:` | :chipmunk: `:chipmunk:` | :skunk: `:skunk:` |
-| :sloth: `:sloth:` | :otter: `:otter:` | :kangaroo: `:kangaroo:` |
-| :giraffe: `:giraffe:` | :feet: `:feet:` | :paw_prints: `:paw_prints:` |
-| :dragon: `:dragon:` | :dragon_face: `:dragon_face:` | :cactus: `:cactus:` |
-| :christmas_tree: `:christmas_tree:` | :evergreen_tree: `:evergreen_tree:` | :deciduous_tree: `:deciduous_tree:` |
-| :palm_tree: `:palm_tree:` | :seedling: `:seedling:` | :herb: `:herb:` |
-| :shamrock: `:shamrock:` | :four_leaf_clover: `:four_leaf_clover:` | :bamboo: `:bamboo:` |
-| :tanabata_tree: `:tanabata_tree:` | :leaves: `:leaves:` | :leafy_green: `:leafy_green:` |
-| :fallen_leaf: `:fallen_leaf:` | :maple_leaf: `:maple_leaf:` | :mushroom: `:mushroom:` |
-| :ear_of_rice: `:ear_of_rice:` | :bouquet: `:bouquet:` | :tulip: `:tulip:` |
-| :rose: `:rose:` | :wilted_flower: `:wilted_flower:` | :sunflower: `:sunflower:` |
-| :blossom: `:blossom:` | :cherry_blossom: `:cherry_blossom:` | :hibiscus: `:hibiscus:` |
-| :ringed_planet: `:ringed_planet:` | :earth_americas: `:earth_americas:` | :earth_africa: `:earth_africa:` |
-| :earth_asia: `:earth_asia:` | :full_moon: `:full_moon:` | :waning_gibbous_moon: `:waning_gibbous_moon:` |
-| :last_quarter_moon: `:last_quarter_moon:` | :waning_crescent_moon: `:waning_crescent_moon:` | :new_moon: `:new_moon:` |
-| :waxing_gibbous_moon: `:waxing_gibbous_moon:` | :waxing_crescent_moon: `:waxing_crescent_moon:` | :first_quarter_moon: `:first_quarter_moon:` |
-| :moon: `:moon:` | :new_moon_with_face: `:new_moon_with_face:` | :full_moon_with_face: `:full_moon_with_face:` |
-| :sun_with_face: `:sun_with_face:` | :first_quarter_moon_with_face: `:first_quarter_moon_with_face:` | :last_quarter_moon_with_face: `:last_quarter_moon_with_face:` |
-| :crescent_moon: `:crescent_moon:` | :dizzy: `:dizzy:` | :star: `:star:` |
-| :star2: `:star2:` | :sparkles: `:sparkles:` | :zap: `:zap:` |
-| :fire: `:fire:` | :boom: `:boom:` | :collision: `:collision:` |
-| :comet: `:comet:` | :sunny: `:sunny:` | :sun_behind_small_cloud: `:sun_behind_small_cloud:` |
-| :partly_sunny: `:partly_sunny:` | :sun_behind_large_cloud: `:sun_behind_large_cloud:` | :sun_behind_rain_cloud: `:sun_behind_rain_cloud:` |
-| :rainbow: `:rainbow:` | :cloud: `:cloud:` | :cloud_with_rain: `:cloud_with_rain:` |
-| :cloud_with_lightning_and_rain: `:cloud_with_lightning_and_rain:` | :cloud_with_lightning: `:cloud_with_lightning:` | :cloud_with_snow: `:cloud_with_snow:` |
-| :snowman_with_snow: `:snowman_with_snow:` | :snowman: `:snowman:` | :snowflake: `:snowflake:` |
-| :wind_face: `:wind_face:` | :dash: `:dash:` | :tornado: `:tornado:` |
-| :fog: `:fog:` | :ocean: `:ocean:` | :droplet: `:droplet:` |
-| :sweat_drops: `:sweat_drops:` | :umbrella: `:umbrella:` 
-
-### Objects
-
-|   |   |   |
-|---|---|---|
-| :watch: `:watch:` | :iphone: `:iphone:` | :calling: `:calling:` |
-| :computer: `:computer:` | :keyboard: `:keyboard:` | :desktop_computer: `:desktop_computer:` |
-| :printer: `:printer:` | :computer_mouse: `:computer_mouse:` | :trackball: `:trackball:` |
-| :joystick: `:joystick:` | :abacus: `:abacus:` | :chess_pawn: `:chess_pawn:` |
-| :clamp: `:clamp:` | :toolbox: `:toolbox:` | :minidisc: `:minidisc:` |
-| :floppy_disk: `:floppy_disk:` | :cd: `:cd:` | :dvd: `:dvd:` |
-| :vhs: `:vhs:` | :camera: `:camera:` | :camera_flash: `:camera_flash:` |
-| :video_camera: `:video_camera:` | :movie_camera: `:movie_camera:` | :film_projector: `:film_projector:` |
-| :film_strip: `:film_strip:` | :telephone_receiver: `:telephone_receiver:` | :phone: `:phone:` |
-| :telephone: `:telephone:` | :pager: `:pager:` | :fax: `:fax:` |
-| :tv: `:tv:` | :radio: `:radio:` | :studio_microphone: `:studio_microphone:` |
-| :level_slider: `:level_slider:` | :control_knobs: `:control_knobs:` | :compass: `:compass:` |
-| :stopwatch: `:stopwatch:` | :timer_clock: `:timer_clock:` | :alarm_clock: `:alarm_clock:` |
-| :mantelpiece_clock: `:mantelpiece_clock:` | :hourglass: `:hourglass:` | :hourglass_flowing_sand: `:hourglass_flowing_sand:` |
-| :satellite: `:satellite:` | :battery: `:battery:` | :electric_plug: `:electric_plug:` |
-| :bulb: `:bulb:` | :flashlight: `:flashlight:` | :candle: `:candle:` |
-| :diya_lamp: `:diya_lamp:` | :wastebasket: `:wastebasket:` | :basket: `:basket:` |
-| :oil_drum: `:oil_drum:` | :money_with_wings: `:money_with_wings:` | :dollar: `:dollar:` |
-| :yen: `:yen:` | :euro: `:euro:` | :pound: `:pound:` |
-| :moneybag: `:moneybag:` | :credit_card: `:credit_card:` | :gem: `:gem:` |
-| :tooth: `:tooth:` | :balance_scale: `:balance_scale:` | :wrench: `:wrench:` |
-| :hammer: `:hammer:` | :hammer_and_pick: `:hammer_and_pick:` | :hammer_and_wrench: `:hammer_and_wrench:` |
-| :pick: `:pick:` | :nut_and_bolt: `:nut_and_bolt:` | :gear: `:gear:` |
-| :chains: `:chains:` | :gun: `:gun:` | :bomb: `:bomb:` |
-| :hocho: `:hocho:` | :knife: `:knife:` | :dagger: `:dagger:` |
-| :crossed_swords: `:crossed_swords:` | :shield: `:shield:` | :smoking: `:smoking:` |
-| :coffin: `:coffin:` | :funeral_urn: `:funeral_urn:` | :amphora: `:amphora:` |
-| :crystal_ball: `:crystal_ball:` | :prayer_beads: `:prayer_beads:` | :barber: `:barber:` |
-| :alembic: `:alembic:` | :telescope: `:telescope:` | :microscope: `:microscope:` |
-| :hole: `:hole:` | :drop_of_blood: `:drop_of_blood:` | :stethoscope: `:stethoscope:` |
-| :pill: `:pill:` | :adhesive_bandage: `:adhesive_bandage:` | :syringe: `:syringe:` |
-| :petri_dish: `:petri_dish:` | :thermometer: `:thermometer:` | :test_tube: `:test_tube:` |
-| :toilet: `:toilet:` | :roll_of_paper: `:roll_of_paper:` | :potable_water: `:potable_water:` |
-| :sponge: `:sponge:` | :soap: `:soap:` | :shower: `:shower:` |
-| :bathtub: `:bathtub:` | :bath: `:bath:` | :razor: `:razor:` |
-| :lotion_bottle: `:lotion_bottle:` | :bellhop_bell: `:bellhop_bell:` | :key: `:key:` |
-| :old_key: `:old_key:` | :bricks: `:bricks:` | :door: `:door:` |
-| :chair: `:chair:` | :couch_and_lamp: `:couch_and_lamp:` | :bed: `:bed:` |
-| :sleeping_bed: `:sleeping_bed:` | :broom: `:broom:` | :framed_picture: `:framed_picture:` |
-| :curling_stone: `:curling_stone:` | :shopping: `:shopping:` | :shopping_cart: `:shopping_cart:` |
-| :jigsaw: `:jigsaw:` | :gift: `:gift:` | :beverage_box: `:beverage_box:` |
-| :balloon: `:balloon:` | :flags: `:flags:` | :ribbon: `:ribbon:` |
-| :confetti_ball: `:confetti_ball:` | :tada: `:tada:` | :firecracker: `:firecracker:` |
-| :yo_yo: `:yo_yo:` | :yarn: `:yarn:` | :dolls: `:dolls:` |
-| :teddy_bear: `:teddy_bear:` | :lantern: `:lantern:` | :izakaya_lantern: `:izakaya_lantern:` |
-| :wind_chime: `:wind_chime:` | :red_envelope: `:red_envelope:` | :envelope: `:envelope:` |
-| :email: `:email:` | :envelope_with_arrow: `:envelope_with_arrow:` | :incoming_envelope: `:incoming_envelope:` |
-| :e-mail: `:e-mail:` | :love_letter: `:love_letter:` | :inbox_tray: `:inbox_tray:` |
-| :outbox_tray: `:outbox_tray:` | :package: `:package:` | :label: `:label:` |
-| :mailbox_closed: `:mailbox_closed:` | :mailbox: `:mailbox:` | :mailbox_with_mail: `:mailbox_with_mail:` |
-| :mailbox_with_no_mail: `:mailbox_with_no_mail:` | :postbox: `:postbox:` | :postal_horn: `:postal_horn:` |
-| :scroll: `:scroll:` | :receipt: `:receipt:` | :page_with_curl: `:page_with_curl:` |
-| :page_facing_up: `:page_facing_up:` | :bookmark_tabs: `:bookmark_tabs:` | :bar_chart: `:bar_chart:` |
-| :chart_with_upwards_trend: `:chart_with_upwards_trend:` | :chart_with_downwards_trend: `:chart_with_downwards_trend:` | :spiral_notepad: `:spiral_notepad:` |
-| :spiral_calendar: `:spiral_calendar:` | :calendar: `:calendar:` | :date: `:date:` |
-| :card_index: `:card_index:` | :card_file_box: `:card_file_box:` | :ballot_box: `:ballot_box:` |
-| :file_cabinet: `:file_cabinet:` | :clipboard: `:clipboard:` | :file_folder: `:file_folder:` |
-| :open_file_folder: `:open_file_folder:` | :card_index_dividers: `:card_index_dividers:` | :newspaper_roll: `:newspaper_roll:` |
-| :newspaper: `:newspaper:` | :notebook: `:notebook:` | :notebook_with_decorative_cover: `:notebook_with_decorative_cover:` |
-| :ledger: `:ledger:` | :closed_book: `:closed_book:` | :green_book: `:green_book:` |
-| :blue_book: `:blue_book:` | :orange_book: `:orange_book:` | :books: `:books:` |
-| :book: `:book:` | :open_book: `:open_book:` | :bookmark: `:bookmark:` |
-| :link: `:link:` | :paperclip: `:paperclip:` | :paperclips: `:paperclips:` |
-| :safety_pin: `:safety_pin:` | :thread: `:thread:` | :triangular_ruler: `:triangular_ruler:` |
-| :straight_ruler: `:straight_ruler:` | :pushpin: `:pushpin:` | :round_pushpin: `:round_pushpin:` |
-| :scissors: `:scissors:` | :axe: `:axe:` | :pen: `:pen:` |
-| :fountain_pen: `:fountain_pen:` | :black_nib: `:black_nib:` | :paintbrush: `:paintbrush:` |
-| :crayon: `:crayon:` | :memo: `:memo:` | :pencil: `:pencil:` |
-| :pencil2: `:pencil2:` | :mag: `:mag:` | :mag_right: `:mag_right:` |
-| :lock_with_ink_pen: `:lock_with_ink_pen:` | :closed_lock_with_key: `:closed_lock_with_key:` | :lock: `:lock:` |
-| :unlock: `:unlock:` | :flying_disc: `:flying_disc:` | :flying_saucer: `:flying_saucer:` |
-| :magnet: `:magnet:` | :gloves: `:gloves:` | :ice_cube: `:ice_cube:` |
-| :kite: `:kite:` | :parachute: `:parachute:` | :nazar_amulet: `:nazar_amulet:` |
-| :bone: `:bone:` | :brain: `:brain:` | :fire_extinguisher: `:fire_extinguisher:` |
 
 ### People
 
@@ -500,52 +382,123 @@
 | :closed_umbrella: `:closed_umbrella:` | :open_umbrella: `:open_umbrella:` | :shipit: `:shipit:` |
 | :trollface: `:trollface:` 
 
-### Places
+### Activities
 
 |   |   |   |
 |---|---|---|
-| :car: `:car:` | :red_car: `:red_car:` | :taxi: `:taxi:` |
-| :blue_car: `:blue_car:` | :bus: `:bus:` | :trolleybus: `:trolleybus:` |
-| :racing_car: `:racing_car:` | :police_car: `:police_car:` | :ambulance: `:ambulance:` |
-| :fire_engine: `:fire_engine:` | :minibus: `:minibus:` | :truck: `:truck:` |
-| :articulated_lorry: `:articulated_lorry:` | :tractor: `:tractor:` | :auto_rickshaw: `:auto_rickshaw:` |
-| :kick_scooter: `:kick_scooter:` | :bike: `:bike:` | :motor_scooter: `:motor_scooter:` |
-| :motorcycle: `:motorcycle:` | :skateboard: `:skateboard:` | :rotating_light: `:rotating_light:` |
-| :oncoming_police_car: `:oncoming_police_car:` | :oncoming_bus: `:oncoming_bus:` | :oncoming_automobile: `:oncoming_automobile:` |
-| :oncoming_taxi: `:oncoming_taxi:` | :aerial_tramway: `:aerial_tramway:` | :mountain_cableway: `:mountain_cableway:` |
-| :suspension_railway: `:suspension_railway:` | :railway_car: `:railway_car:` | :train: `:train:` |
-| :mountain_railway: `:mountain_railway:` | :monorail: `:monorail:` | :bullettrain_side: `:bullettrain_side:` |
-| :bullettrain_front: `:bullettrain_front:` | :light_rail: `:light_rail:` | :steam_locomotive: `:steam_locomotive:` |
-| :train2: `:train2:` | :metro: `:metro:` | :tram: `:tram:` |
-| :station: `:station:` | :helicopter: `:helicopter:` | :small_airplane: `:small_airplane:` |
-| :airplane: `:airplane:` | :flight_departure: `:flight_departure:` | :flight_arrival: `:flight_arrival:` |
-| :rocket: `:rocket:` | :artificial_satellite: `:artificial_satellite:` | :seat: `:seat:` |
-| :canoe: `:canoe:` | :rowboat: `:rowboat:` | :boat: `:boat:` |
-| :sailboat: `:sailboat:` | :motor_boat: `:motor_boat:` | :speedboat: `:speedboat:` |
-| :passenger_ship: `:passenger_ship:` | :ferry: `:ferry:` | :ship: `:ship:` |
-| :sled: `:sled:` | :anchor: `:anchor:` | :construction: `:construction:` |
-| :fuelpump: `:fuelpump:` | :busstop: `:busstop:` | :vertical_traffic_light: `:vertical_traffic_light:` |
-| :traffic_light: `:traffic_light:` | :world_map: `:world_map:` | :moyai: `:moyai:` |
-| :statue_of_liberty: `:statue_of_liberty:` | :fountain: `:fountain:` | :tokyo_tower: `:tokyo_tower:` |
-| :european_castle: `:european_castle:` | :japanese_castle: `:japanese_castle:` | :stadium: `:stadium:` |
-| :ferris_wheel: `:ferris_wheel:` | :roller_coaster: `:roller_coaster:` | :carousel_horse: `:carousel_horse:` |
-| :parasol_on_ground: `:parasol_on_ground:` | :beach_umbrella: `:beach_umbrella:` | :desert_island: `:desert_island:` |
-| :mountain: `:mountain:` | :mountain_snow: `:mountain_snow:` | :mount_fuji: `:mount_fuji:` |
-| :volcano: `:volcano:` | :desert: `:desert:` | :camping: `:camping:` |
-| :tent: `:tent:` | :railway_track: `:railway_track:` | :motorway: `:motorway:` |
-| :building_construction: `:building_construction:` | :factory: `:factory:` | :house: `:house:` |
-| :house_with_garden: `:house_with_garden:` | :houses: `:houses:` | :derelict_house: `:derelict_house:` |
-| :office: `:office:` | :department_store: `:department_store:` | :post_office: `:post_office:` |
-| :european_post_office: `:european_post_office:` | :hospital: `:hospital:` | :bank: `:bank:` |
-| :hotel: `:hotel:` | :convenience_store: `:convenience_store:` | :school: `:school:` |
-| :love_hotel: `:love_hotel:` | :wedding: `:wedding:` | :classical_building: `:classical_building:` |
-| :church: `:church:` | :mosque: `:mosque:` | :synagogue: `:synagogue:` |
-| :kaaba: `:kaaba:` | :shinto_shrine: `:shinto_shrine:` | :hindu_temple: `:hindu_temple:` |
-| :japan: `:japan:` | :rice_scene: `:rice_scene:` | :national_park: `:national_park:` |
-| :sunrise: `:sunrise:` | :sunrise_over_mountains: `:sunrise_over_mountains:` | :stars: `:stars:` |
-| :sparkler: `:sparkler:` | :fireworks: `:fireworks:` | :city_sunrise: `:city_sunrise:` |
-| :city_sunset: `:city_sunset:` | :cityscape: `:cityscape:` | :night_with_stars: `:night_with_stars:` |
-| :milky_way: `:milky_way:` | :bridge_at_night: `:bridge_at_night:` | :foggy: `:foggy:` |
+| :soccer: `:soccer:` | :basketball: `:basketball:` | :football: `:football:` |
+| :baseball: `:baseball:` | :softball: `:softball:` | :tennis: `:tennis:` |
+| :volleyball: `:volleyball:` | :rugby_football: `:rugby_football:` | :8ball: `:8ball:` |
+| :ping_pong: `:ping_pong:` | :badminton: `:badminton:` | :goal_net: `:goal_net:` |
+| :ice_hockey: `:ice_hockey:` | :field_hockey: `:field_hockey:` | :cricket_game: `:cricket_game:` |
+| :lacrosse: `:lacrosse:` | :golf: `:golf:` | :bow_and_arrow: `:bow_and_arrow:` |
+| :fishing_pole_and_fish: `:fishing_pole_and_fish:` | :boxing_glove: `:boxing_glove:` | :martial_arts_uniform: `:martial_arts_uniform:` |
+| :ice_skate: `:ice_skate:` | :ski: `:ski:` | :skier: `:skier:` |
+| :snowboarder: `:snowboarder:` | :weight_lifting: `:weight_lifting:` | :weight_lifting_woman: `:weight_lifting_woman:` |
+| :weight_lifting_man: `:weight_lifting_man:` | :person_fencing: `:person_fencing:` | :wrestling: `:wrestling:` |
+| :women_wrestling: `:women_wrestling:` | :men_wrestling: `:men_wrestling:` | :cartwheeling: `:cartwheeling:` |
+| :woman_cartwheeling: `:woman_cartwheeling:` | :man_cartwheeling: `:man_cartwheeling:` | :basketball_woman: `:basketball_woman:` |
+| :basketball_man: `:basketball_man:` | :handball_person: `:handball_person:` | :woman_playing_handball: `:woman_playing_handball:` |
+| :man_playing_handball: `:man_playing_handball:` | :golfing_woman: `:golfing_woman:` | :golfing_man: `:golfing_man:` |
+| :climbing: `:climbing:` | :climbing_woman: `:climbing_woman:` | :climbing_man: `:climbing_man:` |
+| :surfer: `:surfer:` | :surfing_woman: `:surfing_woman:` | :surfing_man: `:surfing_man:` |
+| :swimmer: `:swimmer:` | :swimming_woman: `:swimming_woman:` | :swimming_man: `:swimming_man:` |
+| :water_polo: `:water_polo:` | :woman_playing_water_polo: `:woman_playing_water_polo:` | :man_playing_water_polo: `:man_playing_water_polo:` |
+| :rowing_woman: `:rowing_woman:` | :rowing_man: `:rowing_man:` | :bouncing_ball_person: `:bouncing_ball_person:` |
+| :bouncing_ball_woman: `:bouncing_ball_woman:` | :bouncing_ball_man: `:bouncing_ball_man:` | :horse_racing: `:horse_racing:` |
+| :bicyclist: `:bicyclist:` | :biking_woman: `:biking_woman:` | :biking_man: `:biking_man:` |
+| :mountain_bicyclist: `:mountain_bicyclist:` | :mountain_biking_woman: `:mountain_biking_woman:` | :mountain_biking_man: `:mountain_biking_man:` |
+| :golfing: `:golfing:` | :running_shirt_with_sash: `:running_shirt_with_sash:` | :medal_sports: `:medal_sports:` |
+| :medal_military: `:medal_military:` | :1st_place_medal: `:1st_place_medal:` | :2nd_place_medal: `:2nd_place_medal:` |
+| :3rd_place_medal: `:3rd_place_medal:` | :trophy: `:trophy:` | :rosette: `:rosette:` |
+| :reminder_ribbon: `:reminder_ribbon:` | :ticket: `:ticket:` | :tickets: `:tickets:` |
+| :circus_tent: `:circus_tent:` | :juggling_person: `:juggling_person:` | :woman_juggling: `:woman_juggling:` |
+| :man_juggling: `:man_juggling:` | :performing_arts: `:performing_arts:` | :art: `:art:` |
+| :clapper: `:clapper:` | :microphone: `:microphone:` | :headphones: `:headphones:` |
+| :musical_score: `:musical_score:` | :musical_keyboard: `:musical_keyboard:` | :drum: `:drum:` |
+| :saxophone: `:saxophone:` | :trumpet: `:trumpet:` | :guitar: `:guitar:` |
+| :violin: `:violin:` | :banjo: `:banjo:` | :game_die: `:game_die:` |
+| :dart: `:dart:` | :bowling: `:bowling:` | :video_game: `:video_game:` |
+| :slot_machine: `:slot_machine:` 
+
+### Objects
+
+|   |   |   |
+|---|---|---|
+| :watch: `:watch:` | :iphone: `:iphone:` | :calling: `:calling:` |
+| :computer: `:computer:` | :keyboard: `:keyboard:` | :desktop_computer: `:desktop_computer:` |
+| :printer: `:printer:` | :computer_mouse: `:computer_mouse:` | :trackball: `:trackball:` |
+| :joystick: `:joystick:` | :abacus: `:abacus:` | :chess_pawn: `:chess_pawn:` |
+| :clamp: `:clamp:` | :toolbox: `:toolbox:` | :minidisc: `:minidisc:` |
+| :floppy_disk: `:floppy_disk:` | :cd: `:cd:` | :dvd: `:dvd:` |
+| :vhs: `:vhs:` | :camera: `:camera:` | :camera_flash: `:camera_flash:` |
+| :video_camera: `:video_camera:` | :movie_camera: `:movie_camera:` | :film_projector: `:film_projector:` |
+| :film_strip: `:film_strip:` | :telephone_receiver: `:telephone_receiver:` | :phone: `:phone:` |
+| :telephone: `:telephone:` | :pager: `:pager:` | :fax: `:fax:` |
+| :tv: `:tv:` | :radio: `:radio:` | :studio_microphone: `:studio_microphone:` |
+| :level_slider: `:level_slider:` | :control_knobs: `:control_knobs:` | :compass: `:compass:` |
+| :stopwatch: `:stopwatch:` | :timer_clock: `:timer_clock:` | :alarm_clock: `:alarm_clock:` |
+| :mantelpiece_clock: `:mantelpiece_clock:` | :hourglass: `:hourglass:` | :hourglass_flowing_sand: `:hourglass_flowing_sand:` |
+| :satellite: `:satellite:` | :battery: `:battery:` | :electric_plug: `:electric_plug:` |
+| :bulb: `:bulb:` | :flashlight: `:flashlight:` | :candle: `:candle:` |
+| :diya_lamp: `:diya_lamp:` | :wastebasket: `:wastebasket:` | :basket: `:basket:` |
+| :oil_drum: `:oil_drum:` | :money_with_wings: `:money_with_wings:` | :dollar: `:dollar:` |
+| :yen: `:yen:` | :euro: `:euro:` | :pound: `:pound:` |
+| :moneybag: `:moneybag:` | :credit_card: `:credit_card:` | :gem: `:gem:` |
+| :tooth: `:tooth:` | :balance_scale: `:balance_scale:` | :wrench: `:wrench:` |
+| :hammer: `:hammer:` | :hammer_and_pick: `:hammer_and_pick:` | :hammer_and_wrench: `:hammer_and_wrench:` |
+| :pick: `:pick:` | :nut_and_bolt: `:nut_and_bolt:` | :gear: `:gear:` |
+| :chains: `:chains:` | :gun: `:gun:` | :bomb: `:bomb:` |
+| :hocho: `:hocho:` | :knife: `:knife:` | :dagger: `:dagger:` |
+| :crossed_swords: `:crossed_swords:` | :shield: `:shield:` | :smoking: `:smoking:` |
+| :coffin: `:coffin:` | :funeral_urn: `:funeral_urn:` | :amphora: `:amphora:` |
+| :crystal_ball: `:crystal_ball:` | :prayer_beads: `:prayer_beads:` | :barber: `:barber:` |
+| :alembic: `:alembic:` | :telescope: `:telescope:` | :microscope: `:microscope:` |
+| :hole: `:hole:` | :drop_of_blood: `:drop_of_blood:` | :stethoscope: `:stethoscope:` |
+| :pill: `:pill:` | :adhesive_bandage: `:adhesive_bandage:` | :syringe: `:syringe:` |
+| :petri_dish: `:petri_dish:` | :thermometer: `:thermometer:` | :test_tube: `:test_tube:` |
+| :toilet: `:toilet:` | :roll_of_paper: `:roll_of_paper:` | :potable_water: `:potable_water:` |
+| :sponge: `:sponge:` | :soap: `:soap:` | :shower: `:shower:` |
+| :bathtub: `:bathtub:` | :bath: `:bath:` | :razor: `:razor:` |
+| :lotion_bottle: `:lotion_bottle:` | :bellhop_bell: `:bellhop_bell:` | :key: `:key:` |
+| :old_key: `:old_key:` | :bricks: `:bricks:` | :door: `:door:` |
+| :chair: `:chair:` | :couch_and_lamp: `:couch_and_lamp:` | :bed: `:bed:` |
+| :sleeping_bed: `:sleeping_bed:` | :broom: `:broom:` | :framed_picture: `:framed_picture:` |
+| :curling_stone: `:curling_stone:` | :shopping: `:shopping:` | :shopping_cart: `:shopping_cart:` |
+| :jigsaw: `:jigsaw:` | :gift: `:gift:` | :beverage_box: `:beverage_box:` |
+| :balloon: `:balloon:` | :flags: `:flags:` | :ribbon: `:ribbon:` |
+| :confetti_ball: `:confetti_ball:` | :tada: `:tada:` | :firecracker: `:firecracker:` |
+| :yo_yo: `:yo_yo:` | :yarn: `:yarn:` | :dolls: `:dolls:` |
+| :teddy_bear: `:teddy_bear:` | :lantern: `:lantern:` | :izakaya_lantern: `:izakaya_lantern:` |
+| :wind_chime: `:wind_chime:` | :red_envelope: `:red_envelope:` | :envelope: `:envelope:` |
+| :email: `:email:` | :envelope_with_arrow: `:envelope_with_arrow:` | :incoming_envelope: `:incoming_envelope:` |
+| :e-mail: `:e-mail:` | :love_letter: `:love_letter:` | :inbox_tray: `:inbox_tray:` |
+| :outbox_tray: `:outbox_tray:` | :package: `:package:` | :label: `:label:` |
+| :mailbox_closed: `:mailbox_closed:` | :mailbox: `:mailbox:` | :mailbox_with_mail: `:mailbox_with_mail:` |
+| :mailbox_with_no_mail: `:mailbox_with_no_mail:` | :postbox: `:postbox:` | :postal_horn: `:postal_horn:` |
+| :scroll: `:scroll:` | :receipt: `:receipt:` | :page_with_curl: `:page_with_curl:` |
+| :page_facing_up: `:page_facing_up:` | :bookmark_tabs: `:bookmark_tabs:` | :bar_chart: `:bar_chart:` |
+| :chart_with_upwards_trend: `:chart_with_upwards_trend:` | :chart_with_downwards_trend: `:chart_with_downwards_trend:` | :spiral_notepad: `:spiral_notepad:` |
+| :spiral_calendar: `:spiral_calendar:` | :calendar: `:calendar:` | :date: `:date:` |
+| :card_index: `:card_index:` | :card_file_box: `:card_file_box:` | :ballot_box: `:ballot_box:` |
+| :file_cabinet: `:file_cabinet:` | :clipboard: `:clipboard:` | :file_folder: `:file_folder:` |
+| :open_file_folder: `:open_file_folder:` | :card_index_dividers: `:card_index_dividers:` | :newspaper_roll: `:newspaper_roll:` |
+| :newspaper: `:newspaper:` | :notebook: `:notebook:` | :notebook_with_decorative_cover: `:notebook_with_decorative_cover:` |
+| :ledger: `:ledger:` | :closed_book: `:closed_book:` | :green_book: `:green_book:` |
+| :blue_book: `:blue_book:` | :orange_book: `:orange_book:` | :books: `:books:` |
+| :book: `:book:` | :open_book: `:open_book:` | :bookmark: `:bookmark:` |
+| :link: `:link:` | :paperclip: `:paperclip:` | :paperclips: `:paperclips:` |
+| :safety_pin: `:safety_pin:` | :thread: `:thread:` | :triangular_ruler: `:triangular_ruler:` |
+| :straight_ruler: `:straight_ruler:` | :pushpin: `:pushpin:` | :round_pushpin: `:round_pushpin:` |
+| :scissors: `:scissors:` | :axe: `:axe:` | :pen: `:pen:` |
+| :fountain_pen: `:fountain_pen:` | :black_nib: `:black_nib:` | :paintbrush: `:paintbrush:` |
+| :crayon: `:crayon:` | :memo: `:memo:` | :pencil: `:pencil:` |
+| :pencil2: `:pencil2:` | :mag: `:mag:` | :mag_right: `:mag_right:` |
+| :lock_with_ink_pen: `:lock_with_ink_pen:` | :closed_lock_with_key: `:closed_lock_with_key:` | :lock: `:lock:` |
+| :unlock: `:unlock:` | :flying_disc: `:flying_disc:` | :flying_saucer: `:flying_saucer:` |
+| :magnet: `:magnet:` | :gloves: `:gloves:` | :ice_cube: `:ice_cube:` |
+| :kite: `:kite:` | :parachute: `:parachute:` | :nazar_amulet: `:nazar_amulet:` |
+| :bone: `:bone:` | :brain: `:brain:` | :fire_extinguisher: `:fire_extinguisher:` |
 
 ### Symbols
 
@@ -651,4 +604,51 @@
 | :clock430: `:clock430:` | :clock530: `:clock530:` | :clock630: `:clock630:` |
 | :clock730: `:clock730:` | :clock830: `:clock830:` | :clock930: `:clock930:` |
 | :clock1030: `:clock1030:` | :clock1130: `:clock1130:` | :clock1230: `:clock1230:` |
+
+### Places
+
+|   |   |   |
+|---|---|---|
+| :car: `:car:` | :red_car: `:red_car:` | :taxi: `:taxi:` |
+| :blue_car: `:blue_car:` | :bus: `:bus:` | :trolleybus: `:trolleybus:` |
+| :racing_car: `:racing_car:` | :police_car: `:police_car:` | :ambulance: `:ambulance:` |
+| :fire_engine: `:fire_engine:` | :minibus: `:minibus:` | :truck: `:truck:` |
+| :articulated_lorry: `:articulated_lorry:` | :tractor: `:tractor:` | :auto_rickshaw: `:auto_rickshaw:` |
+| :kick_scooter: `:kick_scooter:` | :bike: `:bike:` | :motor_scooter: `:motor_scooter:` |
+| :motorcycle: `:motorcycle:` | :skateboard: `:skateboard:` | :rotating_light: `:rotating_light:` |
+| :oncoming_police_car: `:oncoming_police_car:` | :oncoming_bus: `:oncoming_bus:` | :oncoming_automobile: `:oncoming_automobile:` |
+| :oncoming_taxi: `:oncoming_taxi:` | :aerial_tramway: `:aerial_tramway:` | :mountain_cableway: `:mountain_cableway:` |
+| :suspension_railway: `:suspension_railway:` | :railway_car: `:railway_car:` | :train: `:train:` |
+| :mountain_railway: `:mountain_railway:` | :monorail: `:monorail:` | :bullettrain_side: `:bullettrain_side:` |
+| :bullettrain_front: `:bullettrain_front:` | :light_rail: `:light_rail:` | :steam_locomotive: `:steam_locomotive:` |
+| :train2: `:train2:` | :metro: `:metro:` | :tram: `:tram:` |
+| :station: `:station:` | :helicopter: `:helicopter:` | :small_airplane: `:small_airplane:` |
+| :airplane: `:airplane:` | :flight_departure: `:flight_departure:` | :flight_arrival: `:flight_arrival:` |
+| :rocket: `:rocket:` | :artificial_satellite: `:artificial_satellite:` | :seat: `:seat:` |
+| :canoe: `:canoe:` | :rowboat: `:rowboat:` | :boat: `:boat:` |
+| :sailboat: `:sailboat:` | :motor_boat: `:motor_boat:` | :speedboat: `:speedboat:` |
+| :passenger_ship: `:passenger_ship:` | :ferry: `:ferry:` | :ship: `:ship:` |
+| :sled: `:sled:` | :anchor: `:anchor:` | :construction: `:construction:` |
+| :fuelpump: `:fuelpump:` | :busstop: `:busstop:` | :vertical_traffic_light: `:vertical_traffic_light:` |
+| :traffic_light: `:traffic_light:` | :world_map: `:world_map:` | :moyai: `:moyai:` |
+| :statue_of_liberty: `:statue_of_liberty:` | :fountain: `:fountain:` | :tokyo_tower: `:tokyo_tower:` |
+| :european_castle: `:european_castle:` | :japanese_castle: `:japanese_castle:` | :stadium: `:stadium:` |
+| :ferris_wheel: `:ferris_wheel:` | :roller_coaster: `:roller_coaster:` | :carousel_horse: `:carousel_horse:` |
+| :parasol_on_ground: `:parasol_on_ground:` | :beach_umbrella: `:beach_umbrella:` | :desert_island: `:desert_island:` |
+| :mountain: `:mountain:` | :mountain_snow: `:mountain_snow:` | :mount_fuji: `:mount_fuji:` |
+| :volcano: `:volcano:` | :desert: `:desert:` | :camping: `:camping:` |
+| :tent: `:tent:` | :railway_track: `:railway_track:` | :motorway: `:motorway:` |
+| :building_construction: `:building_construction:` | :factory: `:factory:` | :house: `:house:` |
+| :house_with_garden: `:house_with_garden:` | :houses: `:houses:` | :derelict_house: `:derelict_house:` |
+| :office: `:office:` | :department_store: `:department_store:` | :post_office: `:post_office:` |
+| :european_post_office: `:european_post_office:` | :hospital: `:hospital:` | :bank: `:bank:` |
+| :hotel: `:hotel:` | :convenience_store: `:convenience_store:` | :school: `:school:` |
+| :love_hotel: `:love_hotel:` | :wedding: `:wedding:` | :classical_building: `:classical_building:` |
+| :church: `:church:` | :mosque: `:mosque:` | :synagogue: `:synagogue:` |
+| :kaaba: `:kaaba:` | :shinto_shrine: `:shinto_shrine:` | :hindu_temple: `:hindu_temple:` |
+| :japan: `:japan:` | :rice_scene: `:rice_scene:` | :national_park: `:national_park:` |
+| :sunrise: `:sunrise:` | :sunrise_over_mountains: `:sunrise_over_mountains:` | :stars: `:stars:` |
+| :sparkler: `:sparkler:` | :fireworks: `:fireworks:` | :city_sunrise: `:city_sunrise:` |
+| :city_sunset: `:city_sunset:` | :cityscape: `:cityscape:` | :night_with_stars: `:night_with_stars:` |
+| :milky_way: `:milky_way:` | :bridge_at_night: `:bridge_at_night:` | :foggy: `:foggy:` |
 
